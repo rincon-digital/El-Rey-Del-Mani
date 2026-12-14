@@ -13,6 +13,9 @@ export default function Navbar() {
     pathname === "/tienda-insumos" || pathname.startsWith("/tienda-insumos/");
   const ayudaActiva = pathname === "/ayuda" || pathname.startsWith("/ayuda/");
 
+  // El catálogo tiene su propia barra (logo + tiendas), sin navbar flotante.
+  if (catalogoActivo) return null;
+
   return (
     <nav className="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl z-50">
       {/* ── CONTENEDOR PRINCIPAL GLASSMÓRFICO (Estilo Píldora) ── */}
@@ -46,7 +49,7 @@ export default function Navbar() {
             Alimentos
           </Link>
           <Link
-            href="/tienda-insumos"
+            href="/catalogo?tienda=insumos"
             aria-current={tiendaActiva ? "page" : undefined}
             className={`font-ui text-[0.75rem] tracking-[0.2em] uppercase transition-colors font-bold ${tiendaActiva ? "text-yellow-500" : "text-white/70 hover:text-yellow-400"}`}
           >
@@ -82,7 +85,7 @@ export default function Navbar() {
             Alimentos
           </Link>
           <Link
-            href="/tienda-insumos"
+            href="/catalogo?tienda=insumos"
             onClick={() => setIsOpen(false)}
             aria-current={tiendaActiva ? "page" : undefined}
             className={`font-ui text-sm tracking-[0.2em] uppercase transition-colors font-bold text-center ${tiendaActiva ? "text-yellow-500" : "text-white/70 hover:text-yellow-400"}`}

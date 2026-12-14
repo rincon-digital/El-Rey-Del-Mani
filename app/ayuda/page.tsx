@@ -95,7 +95,7 @@ export default function AyudaPage() {
             Ver alimentos
           </Link>
           <Link
-            href="/tienda-insumos"
+            href="/catalogo?tienda=insumos"
             className="rounded-full border border-white/10 px-5 py-3 text-xs font-bold uppercase tracking-wider text-white/70 hover:border-yellow-500/40 hover:text-yellow-500"
           >
             Ver insumos y librería

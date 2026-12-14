@@ -25,7 +25,7 @@ export default function Footer() {
             <Link href="/catalogo" className="hover:text-yellow-500">
               Alimentos
             </Link>
-            <Link href="/tienda-insumos" className="hover:text-yellow-500">
+            <Link href="/catalogo?tienda=insumos" className="hover:text-yellow-500">
               Insumos y librería
             </Link>
             <Link href="/ayuda" className="hover:text-yellow-500">
