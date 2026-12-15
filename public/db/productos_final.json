@@ -796,6 +796,21 @@
       ]
     },
     {
+      "producto": "Coriandro (Cilantro en Grano)",
+      "categoria": "condimentos",
+      "sabores": [],
+      "presentaciones": [
+        {
+          "detalle": "100GR",
+          "precio": "$ 2.270,00"
+        },
+        {
+          "detalle": "X KG",
+          "precio": "$ 10.790,00"
+        }
+      ]
+    },
+    {
       "producto": "Caldo de Verdura",
       "categoria": "condimentos",
       "sabores": [
@@ -2731,6 +2746,21 @@
       ]
     },
     {
+      "producto": "Eritritol",
+      "categoria": "varios",
+      "sabores": [],
+      "presentaciones": [
+        {
+          "detalle": "500GR",
+          "precio": "$ 12.370,00"
+        },
+        {
+          "detalle": "X KG",
+          "precio": "$ 23.150,00"
+        }
+      ]
+    },
+    {
       "producto": "Fécula de Maíz",
       "categoria": "varios",
       "sabores": [],
@@ -3099,7 +3129,18 @@
     },
     {
       "producto": "Caramelo de Miel",
-      "categoria": "mercaderías varias",
+      "categoria": "golosinas",
+      "sabores": [],
+      "presentaciones": [
+        {
+          "detalle": "X KG",
+          "precio": "$ 14.400,00"
+        }
+      ]
+    },
+    {
+      "producto": "Caramelo de Arándanos",
+      "categoria": "golosinas",
       "sabores": [],
       "presentaciones": [
         {
